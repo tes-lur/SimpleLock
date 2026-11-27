@@ -8,6 +8,8 @@ SimpleLock stays running in its control window so it can relock after idle.
 
 Download the latest Windows executable from the
 [GitHub Releases](https://github.com/tes-lur/SimpleLock/releases) page.
+The `.exe` is packaged from `lockscreen.py` with PyInstaller using
+`SimpleLock.spec`.
 
 ## Run
 
