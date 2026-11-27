@@ -4,6 +4,11 @@ SimpleLock is a Windows-only Tkinter lock-screen overlay with a blurred
 desktop background and an optional live visible region. After unlocking,
 SimpleLock stays running in its control window so it can relock after idle.
 
+## Download
+
+Download the latest Windows executable from the
+[GitHub Releases](https://github.com/tes-lur/SimpleLock/releases) page.
+
 ## Run
 
 Install Pillow, then run `python lockscreen.py` on Windows:
@@ -50,3 +55,7 @@ SimpleLock is an app overlay, not the Windows secure lock screen. Use Windows'
 built-in lock while unlocked for stronger system-level protection.
 
 The emergency exit shortcut while locked is **Ctrl+Alt+Shift+Q**.
+
+## License
+
+SimpleLock is released under the [MIT License](LICENSE).
